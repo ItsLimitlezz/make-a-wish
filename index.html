@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Make a Wish</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; media-src 'self' blob: mediastream:; worker-src 'self' blob:; img-src 'self' data:">
+<link rel="stylesheet" href="styles.css"></head><body data-screen="start">
+<canvas id="cake" aria-hidden="true"></canvas>
+<main id="play"><div role="status" aria-live="polite"><h1 id="big"></h1><p id="small"></p></div>
+<p id="keys" hidden>Practice mode: keyboard only, no camera. L is a laugh.</p>
+<div id="lungbox" hidden aria-hidden="true"><i id="lung"></i></div>
+<div id="mebox" hidden><video id="me" muted playsinline></video><span>Live. Nothing is recorded.</span><pre id="signals" aria-hidden="true"></pre></div>
+<div id="tools"><button id="skip" hidden>Do this step for me</button><button id="stop">Stop and turn off the camera</button></div></main>
+<section class="panel" id="start"><h1>Make a wish</h1><p class="lead">A birthday cake you blow out with your real breath.</p>
+<label for="name">Whose birthday is it?</label><input id="name" maxlength="30" autocomplete="off" placeholder="Name (optional)">
+<label for="candles">Candles: <output id="count">5</output></label><input id="candles" type="range" min="1" max="9" value="5">
+<label class="check"><input id="tricks" type="checkbox" checked> Add a trick candle that comes back if you laugh</label>
+<details id="keybox"><summary>SmartSpectra API key</summary><input id="key" type="password" autocomplete="off" aria-label="SmartSpectra API key" placeholder="Paste your key"><button id="forget" class="link">Remove it from this computer</button></details>
+<p class="fine">Your camera reads your breathing, pulse, eyes and smile while you play. The video stays on this computer and nothing is saved. Your wish is never asked for.</p>
+<button id="go" class="main">Turn on the camera and start</button><button id="practice" class="link">Try it with the keyboard</button><p id="problem" role="alert"></p></section>
+<section class="panel" id="end" hidden><h1 id="hello"></h1><p class="lead" id="result"></p><p class="fine">The camera is off. Your readings are gone.</p><button id="save" class="main">Save a card</button><button id="again" class="link">Light them again</button></section>
+<script src="dist/ui.js"></script></body></html>
